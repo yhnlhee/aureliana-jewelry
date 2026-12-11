@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aureliana Jewelry - Auric Veil Bracelet</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css"> <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display&display=swap" rel="stylesheet" />
+  <style>
+    .reviews-section {
+      margin-top: 60px;
+      padding: 40px 0;
+      border-top: 1px solid #eaeaea;
+      background: #f9f7f3;
+    }
+    .reviews-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .average-rating {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #b8860b;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .review {
+      padding: 24px 28px;
+      margin-bottom: 32px;
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(212,175,55,0.07);
+      border: 1.5px solid #f0eade;
+    }
+    .review-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .reviewer-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .reviewer-name {
+      font-weight: bold;
+      color: #473936;
+      font-size: 1.08rem;
+    }
+    .rating {
+      color: #d4af37;
+      font-size: 1.1rem;
+    }
+    .review-date {
+      color: #888;
+      font-size: 0.98rem;
+    }
+    .review-text {
+      color: #473936;
+      line-height: 1.6;
+      font-size: 1.08rem;
+      margin-top: 6px;
+    }
+    .add-review {
+      background-color: #fffbe6;
+      padding: 36px 32px;
+      border-radius: 12px;
+      margin-top: 40px;
+      box-shadow: 0 2px 12px rgba(212,175,55,0.07);
+      border: 1.5px solid #f0eade;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .add-review h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      margin-bottom: 18px;
+      color: #b8860b;
+      text-align: center;
+    }
+    .form-group {
+      margin-bottom: 18px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 7px;
+      font-weight: 600;
+      color: #473936;
+    }
+    .form-group input[type="text"],
+    .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #e6c8a3;
+      border-radius: 6px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.08rem;
+    }
+    .star-rating {
+      font-size: 1.4rem;
+      color: #e6c8a3;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+    .star-rating .star {
+      color: #e6c8a3;
+      transition: color 0.2s;
+    }
+    .star-rating .star.selected,
+    .star-rating .star.hovered {
+      color: #d4af37;
+    }
+    .submit-review-btn {
+      background-color: #b8860b;
+      color: white;
+      border: none;
+      padding: 14px 0;
+      font-size: 1.1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 100%;
+      font-weight: 600;
+      transition: background-color 0.3s;
+    }
+    .submit-review-btn:hover {
+      background-color: #a5770a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="aurelianalogo.png" alt="Aureliana Jewelry" /> <span class="logo-text">Aureliana Jewelry</span>
+      </div>
+      <div class="hamburger-menu">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+      <div class="nav-links-container">
+        <ul class="nav-links">
+          <li><a href="../../index.html"><i class="fas fa-home"></i> Home</a></li>
+          <li><a href="../../cart/cart.html" class="active"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+          <li><a href="../../contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+          <li><a href="../../about.html"><i class="fas fa-info-circle"></i> About</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="about-section">
+      <div class="about-product-wrapper">
+        <div class="zoom-container">
+          <img src="BG001.png" alt="Auric Veil" />
+        </div>
+
+        <div class="right">
+          <h1 class="title">Auric Veil</h1>
+          <div class="price">₱8,200.00</div>
+          <p class="description">
+            Delicate and fluid, Auric Veil drapes like golden silk—capturing light with every movement for an effortlessly luxurious look.
+          </p>
+
+          <div class="product-details">
+            <label>Material:</label>
+            <div class="static-label">Gold</div>
+
+            <label for="size">Size</label>
+            <select id="size" name="size" class="static-label dropdown-select">
+              <option value="">Select a size</option>
+              <option value="xs">Extra Small (5.5" - 6")</option>
+              <option value="s">Small (6" - 6.5")</option>
+              <option value="m">Medium (6.5" - 7") – Most popular</option>
+              <option value="l">Large (7" - 7.5")</option>
+              <option value="xl">Extra Large (7.5" - 8")</option>
+            </select>
+
+            <label for="quantity">Quantity:</label>
+            <div class="quantity-control">
+              <button type="button" class="qty-btn" id="decrease">−</button>
+              <input type="number" id="quantity" name="quantity" value="1" min="1">
+              <button type="button" class="qty-btn" id="increase">+</button>
+            </div>
+          </div>
+
+          <a href="../../cart/cart.html">
+            <button class="btn add-to-cart-btn"
+              data-product-id="BG001"
+              data-product-name="Auric Veil"
+              data-product-price="8200.00"
+              data-product-image="Product page/Bracelet/BG001.png"
+              data-product-description="Delicate and fluid, Auric Veil drapes like golden silk—capturing light with every movement for an effortlessly luxurious look."
+              data-product-material="Gold">
+              Add to Cart
+            </button>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="reviews-section" id="reviews">
+      <div class="reviews-container">
+        <h2>Customer Reviews</h2>
+        {% if reviews %}
+          <div class="average-rating" style="font-size:1.3rem;margin-bottom:10px;">
+            {% set avg = (reviews|map(attribute='rating')|sum / reviews|length) %}
+            <span style="color:#d4af37;">&#9733;</span> {{ '%.2f'|format(avg) }} / 5.0 ({{ reviews|length }} review{{ 's' if reviews|length > 1 else '' }})
+          </div>
+        {% endif %}
+        {% for review in reviews %}
+        <div class="review">
+          <div class="review-header">
+            <div class="reviewer-info">
+              <span class="reviewer-name">{{ review.user_name }}</span>
+              <div class="rating">
+                {% for i in range(1, 6) %}
+                  <i class="fas fa-star{% if i > review.rating %}-o{% endif %}"></i>
+                {% endfor %}
+              </div>
+            </div>
+            <span class="review-date">{{ review.created_at.strftime('%b %d, %Y %I:%M %p') }}</span>
+          </div>
+          <p class="review-text">{{ review.comment }}</p>
+        </div>
+        {% else %}
+        <p style="color:#888;">No reviews yet. Be the first to review this product!</p>
+        {% endfor %}
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="newsletter">
+        <h3>Newsletter</h3>
+        <p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
+        <form>
+          <input type="email" placeholder="Your email address" aria-label="Email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4>Necklaces</h4>
+          <ul>
+            <li><a href="../Necklace/NG001.html">Coquette Ribbon Necklace</a></li>
+            <li><a href="../Necklace/NG002.html">Golden Butterfly Necklace</a></li>
+            <li><a href="../Necklace/NG003.html">Vintage Heart Necklace</a></li>
+            <li><a href="../Necklace/NRG001.html">Aurora Heart Necklace</a></li>
+            <li><a href="../Necklace/NRG002.html">Drop Pendant Necklace</a></li>
+            <li><a href="../Necklace/NRG003.html">Lucky Pendant Necklace</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Rings</h4>
+          <ul>
+            <li><a href="../Ring/RG001.html">Opulent Eternity Ring</a></li>
+            <li><a href="../Ring/RG002.html">Butterfly Bliss Ring</a></li>
+            <li><a href="../Ring/RG003.html">Celestial Embrace Ring</a></li>
+            <li><a href="../Ring/RRG001.html">Butterfly Blossoms Ring</a></li>
+            <li><a href="../Ring/RRG002.html">Enchanted Vines Ring</a></li>
+            <li><a href="../Ring/RRG003.html">Infinity Elegance Ring</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Bracelets</h4>
+          <ul>
+            <li><a href="../Bracelet/BG001.html">Auric Veil Bracelet</a></li>
+            <li><a href="../Bracelet/BG002.html">Aurum Embrace Bracelet</a></li>
+            <li><a href="../Bracelet/BG003.html">Golden Harmony Bracelet</a></li>
+            <li><a href="../Bracelet/BRG001.html">Blush Radiance Bracelet</a></li>
+            <li><a href="../Bracelet/BRG002.html">Rosé Serpent Bracelet</a></li>
+            <li><a href="../Bracelet/BRG003.html">Vinea Rosa Bracelet</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Earrings</h4>
+          <ul>
+            <li><a href="../Earring/EG001.html">Solstice Lustre Earring</a></li>
+            <li><a href="../Earring/EG002.html">Ambroise Clair Earring</a></li>
+            <li><a href="../Earring/EG003.html">Luxeria Dawn Earring</a></li>
+            <li><a href="../Earring/ERG001.html">Château Lumiére Earring</a></li>
+            <li><a href="../Earring/ERG002.html">Champagne Halo Earring</a></li>
+            <li><a href="../Earring/ERG003.html">Chrysalis Monarch Earring</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="../../about.html">About Us</a></li>
+            <li><a href="../../our-values.html">Our Values</a></li>
+            <li><a href="../../terms.html">Terms & Conditions</a></li>
+            <li><a href="../../privacy.html">Privacy Policy</a></li>
+            <li><a href="../../contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; Aureliana Jewelry 2025
+    </div>
+  </footer>
+
+  <script src="../../cart/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Hamburger menu functionality
+      const hamburger = document.querySelector('.hamburger-menu');
+      const navLinksContainer = document.querySelector('.nav-links-container');
+
+      if (hamburger && navLinksContainer) { // Ensure elements exist before adding listeners
+        hamburger.addEventListener('click', function () {
+          hamburger.classList.toggle('active');
+          navLinksContainer.classList.toggle('active');
+        });
+
+        // Optional: Close menu when a link is clicked
+        const navLinks = document.querySelectorAll('.nav-links li a');
+        navLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navLinksContainer.classList.remove('active');
+          });
+        });
+      }
+
+      // Quantity control for product page
+      const quantityInput = document.getElementById('quantity');
+      const decreaseBtn = document.getElementById('decrease');
+      const increaseBtn = document.getElementById('increase');
+
+      if (quantityInput && decreaseBtn && increaseBtn) {
+        decreaseBtn.addEventListener('click', () => {
+          if (parseInt(quantityInput.value) > 1) {
+            quantityInput.value = parseInt(quantityInput.value) - 1;
+          }
+        });
+
+        increaseBtn.addEventListener('click', () => {
+          quantityInput.value = parseInt(quantityInput.value) + 1;
+        });
+      }
+
+      // Basic Add to Cart functionality
+      const addToCartBtn = document.querySelector('.add-to-cart-btn');
+      if (addToCartBtn) {
+        addToCartBtn.addEventListener('click', function(event) {
+          // Get product details from data attributes
+          const productId = this.dataset.productId;
+          const productName = this.dataset.productName;
+          const productPrice = parseFloat(this.dataset.productPrice);
+          const productImage = this.dataset.productImage;
+          const productDescription = this.dataset.productDescription;
+          const productMaterial = this.dataset.productMaterial;
+          const quantity = parseInt(document.getElementById('quantity').value);
+          const sizeSelect = document.getElementById('size');
+          const size = sizeSelect ? sizeSelect.value : 'N/A'; // Get selected size
+
+          if (!size || size === "") {
+            alert("Please select a size before adding to cart.");
+            event.preventDefault(); // Stop navigation if size is not selected
+            return;
+          }
+
+          const item = {
+            id: productId,
+            name: productName,
+            price: productPrice,
+            image: productImage,
+            description: productDescription,
+            material: productMaterial,
+            quantity: quantity,
+            size: size
+          };
+
+          console.log('Adding to cart:', item);
+
+          let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+          // Check if item already exists in cart with same size
+          const existingItemIndex = cart.findIndex(cartItem => cartItem.id === item.id && cartItem.size === item.size);
+
+          if (existingItemIndex > -1) {
+            // Update quantity if exists
+            cart[existingItemIndex].quantity += item.quantity;
+          } else {
+            // Add new item
+            cart.push(item);
+          }
+
+          localStorage.setItem('cart', JSON.stringify(cart));
+          alert(`${item.name} (Size: ${item.size}, Qty: ${item.quantity}) added to cart!`);
+
+          // Optionally, navigate to cart page after adding
+          // window.location.href = '../../cart/cart.html';
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+```
+○ = START/END (Circle)
+□ = PROCESS (Rectangle)
+◇ = DECISION (Diamond)
+▶ = FLOW DIRECTION
+```
+
+---
+
+## System Flowchart
+
+```
+                              ○
+                            START
+                              │
+                              ▼
+                    ┌─────────────────┐
+                    │  USER VISITS    │
+                    │    WEBSITE      │
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ◇─────────────────◇
+                   /                   \
+                  /                     \
+            LOGGED IN?              NEW USER?
+               /                         \
+              ○                           ○
+             YES                         YES
+              │                           │
+              ▼                           ▼
+    ┌──────────────────┐    ┌─────────────────────┐
+    │ SHOW USER DATA   │    │ SHOW REGISTER PAGE  │
+    │ (NAME, ADDRESS)  │    │ OR LOGIN PAGE       │
+    └────────┬─────────┘    └──────────┬──────────┘
+             │                         │
+             └─────────────┬───────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ BROWSE PRODUCTS │
+                  │  BY CATEGORY    │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ◇─────────────────◇
+                 /                   \
+                /                     \
+          SELECT A               CONTINUE
+          PRODUCT?               BROWSING?
+             /                       \
+            ○                         ○
+           YES                       YES
+            │                         │
+            ▼                         │
+    ┌───────────────────┐           │
+    │ VIEW PRODUCT      │           │
+    │ DETAILS, REVIEWS, │           │
+    │ PRICE, IMAGES     │           │
+    └────────┬──────────┘           │
+             │                      │
+             ▼                      │
+    ◇─────────────────◇             │
+   /                   \            │
+  /                     \           │
+ADD TO CART?       VIEW MORE?       │
+   /                     \          │
+  ○                       ○         │
+ YES                     YES        │
+  │                       │         │
+  ▼                       └─────────┘
+┌──────────────────┐
+│ ADD ITEM TO CART │
+│ (SESSION STORE)  │
+└────────┬─────────┘
+         │
+         ▼
+┌──────────────────┐
+│  CONTINUE SHOP?  │
+└────────┬─────────┘
+         │
+    ◇────┴──────◇
+   /            \
+  /              \
+YES             NO
+ │               │
+ │               ▼
+ │      ┌─────────────────┐
+ │      │  VIEW CART      │
+ │      │  ITEMS & TOTALS │
+ │      └────────┬────────┘
+ │               │
+ │               ▼
+ │      ◇─────────────────◇
+ │     /                   \
+ │    /                     \
+ │  PROCEED TO          MODIFY
+ │  CHECKOUT?           CART?
+ │   /                       \
+ │  ○                         ○
+ │ YES                       YES
+ │  │                         │
+ └──┘                         │
+    │                         │
+    │       ┌─────────────────┘
+    │       │
+    ▼       ▼
+  ┌──────────────────┐
+  │  ENTER SHIPPING  │
+  │  ADDRESS & CITY  │
+  └────────┬─────────┘
+           │
+           ▼
+  ┌──────────────────┐
+  │  SELECT PAYMENT  │
+  │     METHOD       │
+  │ (Credit/PayPal)  │
+  └────────┬─────────┘
+           │
+           ▼
+  ┌──────────────────┐
+  │ REVIEW ORDER     │
+  │ SUMMARY          │
+  └────────┬─────────┘
+           │
+           ▼
+  ┌──────────────────┐
+  │ CONFIRM ORDER    │
+  │ (PLACE ORDER)    │
+  └────────┬─────────┘
+           │
+           ▼
+  ┌──────────────────┐
+  │ PROCESS PAYMENT  │
+  │ VALIDATION       │
+  └────────┬─────────┘
+           │
+           ▼
+  ◇─────────────────◇
+ /                   \
+/                     \
+PAYMENT           PAYMENT
+SUCCESS?          FAILED?
+  /                     \
+ ○                       ○
+YES                     YES
+ │                       │
+ ▼                       ▼
+┌──────────────────┐   ┌──────────────┐
+│ DEDUCT INVENTORY │   │ ERROR PAGE   │
+│ LOG CHANGE       │   │ (RETRY)      │
+└────────┬─────────┘   └──────┬───────┘
+         │                    │
+         ▼                    │
+┌──────────────────┐          │
+│ CREATE ORDER     │          │
+│ IN DATABASE      │          │
+└────────┬─────────┘          │
+         │                    │
+         ▼                    │
+┌──────────────────┐          │
+│ TRIGGER SERVICES │          │
+│ • EMAIL (20pts)  │          │
+│ • SMS (20pts)    │          │
+│ • AI (20pts)     │          │
+│ • PAYPAL (20pts) │          │
+│ • API (22pts)    │          │
+└────────┬─────────┘          │
+         │                    │
+         ▼                    │
+┌──────────────────┐          │
+│ SHOW RECEIPT     │          │
+│ PAGE             │          │
+│ (Order ID)       │          │
+└────────┬─────────┘          │
+         │                    │
+         └──────┬─────────────┘
+                │
+                ▼
+       ┌─────────────────┐
+       │ VIEW MY ACCOUNT │
+       │ (ORDER HISTORY) │
+       └────────┬────────┘
+                │
+                ▼
+                ○
+              END
+```
+
+---
